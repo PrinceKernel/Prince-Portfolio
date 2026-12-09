@@ -515,14 +515,17 @@ img {
     margin-bottom: 10px;
     margin-top: 50px;
     font-family: "Pacifico", "Great Vibes", "DynaPuff", cursive;
+
+
+    
    
 }
 
-.skills-grid {
+/* .skills-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
-}
+} */
 
 .skills-grid {
     height: 100%;
@@ -531,10 +534,9 @@ img {
     gap: 20px;
     /* border: 1px solid blue; */
     padding: 20px;
-    /* background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1)); */
-    background-color: rgb(249 250 251 / var(--tw-bg-opacity, 1));
     border:1px solid black ;
     border-radius: 20px;
+      background: #171525;
 
 }
 
@@ -732,6 +734,9 @@ img {
     .skills-grid {
         grid-template-columns: repeat(3, 1fr);
 
+    }
+    .hero{
+        min-height: 60vh;
     }
 
 }
